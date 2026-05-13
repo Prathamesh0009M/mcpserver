@@ -1,0 +1,19 @@
+{
+  "name": "fusion-ai-assembly-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Node.js MCP server (stdio) that forwards assembly diagnostics to a Fusion 360 Python add-in HTTP bridge.",
+  "bin": {
+    "fusion-ai-assembly-mcp": "./src/server.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0"
+  }
+}
